@@ -13,3 +13,6 @@ package-lock.json
 *.ntvs*
 *.njsproj
 *.sln
+*.iml
+test/target
+
